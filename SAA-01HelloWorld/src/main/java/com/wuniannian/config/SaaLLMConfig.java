@@ -19,9 +19,19 @@ public class SaaLLMConfig {
     @Value("${spring.ai.dashscope.api-key}")
     private String apiKey;
 
-    @Bean
-    public DashScopeApi dashScopeApi(){
+//    @Bean
+//    public DashScopeApi dashScopeApi(){
+//
+//        return DashScopeApi.builder().apiKey(apiKey).build();
+//    }
 
-        return DashScopeApi.builder().apiKey(apiKey).build();
+    /**
+     * 方式2:System.getenv("环境变量")
+     * 持有yml文件配置：spring.ai.dashscope.api-key=${aliQwen-api}
+     * @return
+     */
+    @Bean
+    public DashScopeApi dashScopeApi() {
+        return DashScopeApi.builder().apiKey(System.getenv("wuniannian")).build();
     }
 }

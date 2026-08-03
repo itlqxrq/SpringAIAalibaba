@@ -12,6 +12,12 @@
 
     <modules>
         <module>SAA-01HelloWorld</module>
+        <module>SAA-02Ollama</module>
+        <module>SAA-03ChatModelClient</module>
+        <module>SAA-04StreamingOutput</module>
+        <module>spring-AI-05chat-Prompt</module>
+        <module>SAA-06PromptTemplate</module>
+        <module>SAA-07StructuredOutPut</module>
     </modules>
 
     <!--
